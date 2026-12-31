@@ -1,8 +1,8 @@
 # macOS
 .DS_Store
 
-# ULS data
-data/
+# ULS data: raw
+data/raw
 *.csv
 *.xlsx
 *.7z
